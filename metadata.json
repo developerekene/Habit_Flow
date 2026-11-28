@@ -1,0 +1,6 @@
+{
+  "name": "HabitFlow",
+  "description": "Offline habit tracker and daily goals companion with streaks, weekly and monthly progress charts, custom reminders, missed habit tracking, and motivational milestones.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
